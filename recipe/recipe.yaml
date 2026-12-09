@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.11"
-  version: "0.1.4"
+  version: "0.1.6"
 
 package:
   name: bax_algorithms
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/bax_algorithms/bax_algorithms-${{ version }}.tar.gz
-  sha256: 7dfa429eb1a65f619454f465bff9cddc253acf8a8a9bb0883bfc23e0f2e254f4
+  sha256: 6c98bcd781e338ceb327b08acdff677cf999bc7b163bbeb230b12a89d99fa7d1
 
 build:
   number: 0
